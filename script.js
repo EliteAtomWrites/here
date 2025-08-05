@@ -1,0 +1,1 @@
+// Final script.js with Paystack and slideshow
